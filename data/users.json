@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1778815640493,
+    "name": "Johhn Libres",
+    "email": "madboyjaya@gmail.com",
+    "phone": "+639650318382",
+    "passwordHash": "c9714bc1c0b310c6640b30d28d90450c:02e2748282dc189577f29fbe46750a1d466fc454c68d0059b05eaef04d864fd71e0f6191647423797f36b471bb50766d14a567c815118761b3582d34f8f8ac5f",
+    "createdAt": "2026-05-15T03:27:20.770Z",
+    "lastLoginAt": "2026-05-15T03:27:20.770Z"
+  },
+  {
+    "id": 1778816851771,
+    "name": "Shai",
+    "email": "madboyjaya12@gmail.com",
+    "phone": "09935347175",
+    "passwordHash": "1c55fafaca26a22b33494ecb1bef2f8a:99aa12f70839a818f35e34994ea2e6f07afa2788b6a30d1222c4e591756cf7db27aa40a9b4b926535741062092338d42805658750e9d24369435c0379de0cc6d",
+    "createdAt": "2026-05-15T03:47:31.950Z",
+    "lastLoginAt": "2026-05-15T03:47:31.950Z"
+  },
+  {
+    "id": 1778817100181,
+    "name": "dan",
+    "email": "johhnjonarcizlibres20@gmail.com",
+    "phone": "09934357175",
+    "passwordHash": "c89456a73d8705baa52985e779cc85b2:3beaa43ac1962bde419e5b34f82d5b136fd5bdd8858c5d3bae8a3378a21cecc7a48e60234abc5dbdb827152e987c4a3e720da3fa94a1ee4d33261a1abaa37248",
+    "createdAt": "2026-05-15T03:51:40.320Z",
+    "lastLoginAt": "2026-05-15T03:51:40.320Z"
+  }
+]

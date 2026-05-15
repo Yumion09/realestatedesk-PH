@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    table{border-collapse:collapse;font-family:Arial,sans-serif;font-size:12px}
+    th,td{border:1px solid #999;padding:6px;vertical-align:top}
+    th{background:#1a1a1a;color:#fff}
+  </style>
+</head>
+<body>
+  <table>
+    <thead>
+      <tr><th>Timestamp</th><th>Action</th><th>Name</th><th>Email</th><th>Phone</th><th>IP</th><th>User Agent</th></tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td style="mso-number-format:'\@';">05/15/2026, 11:27:20</td>
+      <td>signup</td>
+      <td>Johhn Libres</td>
+      <td>madboyjaya@gmail.com</td>
+      <td style="mso-number-format:'\@';">+639650318382</td>
+      <td>::1</td>
+      <td>Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36</td>
+    </tr>
+    <tr>
+      <td style="mso-number-format:'\@';">05/15/2026, 11:47:31</td>
+      <td>signup</td>
+      <td>Shai</td>
+      <td>madboyjaya12@gmail.com</td>
+      <td style="mso-number-format:'\@';">09935347175</td>
+      <td>::1</td>
+      <td>Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36</td>
+    </tr>
+    <tr>
+      <td style="mso-number-format:'\@';">05/15/2026, 11:51:40</td>
+      <td>signup</td>
+      <td>dan</td>
+      <td>johhnjonarcizlibres20@gmail.com</td>
+      <td style="mso-number-format:'\@';">09934357175</td>
+      <td>::1</td>
+      <td>Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36</td>
+    </tr></tbody>
+  </table>
+</body>
+</html>
